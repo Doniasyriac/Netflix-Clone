@@ -1,0 +1,300 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:black;
+    color:white;
+}
+
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(
+    rgba(0,0,0,0.7),
+    rgba(0,0,0,0.7)),
+    url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba");
+
+    background-size:cover;
+    background-position:center;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 80px;
+}
+
+.logo{
+    color:#E50914;
+    font-size:50px;
+    font-weight:bold;
+}
+
+nav button{
+    background:#E50914;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.content{
+    height:80vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.content h1{
+    font-size:60px;
+    max-width:800px;
+}
+
+.content h3{
+    margin-top:20px;
+    font-size:28px;
+}
+
+.content p{
+    margin-top:20px;
+    font-size:20px;
+}
+
+.email-box{
+    margin-top:30px;
+    display:flex;
+}
+
+.email-box input{
+    width:400px;
+    padding:18px;
+    font-size:18px;
+}
+
+.email-box button{
+    background:#E50914;
+    color:white;
+    border:none;
+    padding:18px 25px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+.feature{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:80px;
+    border-top:8px solid #222;
+}
+
+.feature img{
+    width:450px;
+}
+
+.text{
+    max-width:500px;
+}
+
+.text h1{
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.text p{
+    font-size:24px;
+}
+
+.faq{
+    padding:80px;
+    border-top:8px solid #222;
+}
+
+.faq h1{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:48px;
+}
+
+details{
+    background:#303030;
+    margin:10px auto;
+    max-width:900px;
+    padding:20px;
+    font-size:24px;
+}
+
+summary{
+    cursor:pointer;
+}
+
+footer{
+    border-top:8px solid #222;
+    padding:50px;
+    color:#999;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+    margin:30px 0;
+}
+
+.footer-grid a{
+    color:#999;
+    text-decoration:none;
+}
+
+footer select{
+    padding:10px;
+    margin-bottom:20px;
+    background:black;
+    color:white;
+    border:1px solid #555;
+}
+
+button:hover{
+    opacity:0.8;
+    transition:0.3s;
+}
+
+.feature img:hover{
+    transform:scale(1.05);
+    transition:0.3s;
+}
+
+.footer-grid a:hover{
+    color:white;
+    text-decoration:underline;
+    transition:0.3s;
+}
+
+details:hover{
+    background:#444;
+    transition:0.3s;
+}
+.signin-container{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba");
+
+    background-size:cover;
+    background-position:center;
+}
+
+.signin-container .logo{
+    padding:30px 50px;
+    color:#E50914;
+    font-size:50px;
+}
+
+.signin-box{
+    width:400px;
+    margin:80px auto;
+    background:rgba(0,0,0,0.75);
+    padding:50px;
+    border-radius:8px;
+}
+
+.signin-box h2{
+    margin-bottom:30px;
+}
+
+.signin-box input{
+    width:100%;
+    padding:15px;
+    margin-bottom:20px;
+    border:none;
+    border-radius:4px;
+    font-size:16px;
+}
+
+.signin-box button{
+    width:100%;
+    padding:15px;
+    background:#E50914;
+    color:white;
+    border:none;
+    border-radius:4px;
+    font-size:18px;
+    cursor:pointer;
+}
+.success-container{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:black;
+    color:white;
+}
+
+.success-container h1{
+    color:#E50914;
+    margin-bottom:20px;
+}
+
+.success-container p{
+    font-size:20px;
+    margin:10px 0;
+}
+
+.success-container button{
+    margin-top:20px;
+    padding:15px 30px;
+    background:#E50914;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:18px;
+}
+.movie-row{
+    display:flex;
+    gap:20px;
+    padding:20px;
+    overflow-x:auto;
+}
+
+.movie-card{
+    min-width:250px;
+    background:#111;
+    border-radius:10px;
+    overflow:hidden;
+    text-align:center;
+}
+
+.movie-card img{
+    width:500%;
+    height:850px;
+    object-fit:cover;
+}
+
+.watch-btn{
+    width:90%;
+    margin:10px;
+    padding:12px;
+    background:#E50914;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.watch-btn:hover{
+    background:#ff1f1f;
+    transform:scale(1.03);
+    transition:0.3s;
+}
